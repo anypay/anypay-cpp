@@ -1,0 +1,14 @@
+/build/
+/out/
+/install/
+compile_commands.json
+.cache/
+.vscode/
+.idea/
+CMakeUserPresets.json
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key

@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "Ubuntu GCC", os: ubuntu-latest, cc: gcc, cxx: g++ }
+          - { name: "Ubuntu Clang", os: ubuntu-latest, cc: clang, cxx: clang++ }
+          - { name: "macOS Apple Clang", os: macos-latest, cc: clang, cxx: clang++ }
+          - { name: "Windows MSVC", os: windows-latest, cc: cl, cxx: cl }
+    env:
+      CC: ${{ matrix.cc }}
+      CXX: ${{ matrix.cxx }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - name: Configure
+        run: cmake --preset release
+      - name: Build (warnings are errors)
+        run: cmake --build --preset release
+      - name: Test
+        run: ctest --preset release
+      - name: Install and build a find_package consumer
+        run: |
+          cmake --install build/release --prefix "${{ runner.temp }}/anypay" --config Release
+          cmake -S tests/consumer -B build/consumer -DCMAKE_PREFIX_PATH="${{ runner.temp }}/anypay" -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/consumer --config Release
+
+  format:
+    name: clang-format
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - run: clang-format --version
+      - run: make lint

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360"
+     role="img" aria-labelledby="title desc">
+  <!--
+    Anypay README hero banner (v2, five-color triangle palette), SDK edition.
+    Repo: anypay-cpp. Accent: #069354.
+    Colors: #0077C0 #F5C867 #E9574F #8D5CA7 #069354 on #161616 (same as anypay-cli, anypay-go, anypay/.github).
+    Motion: 12 s loop, CSS only, still frame under prefers-reduced-motion.
+  -->
+  <title id="title">Anypay for C++: Anypay</title>
+  <desc id="desc">C++ client for the Anypay API and CloudEvents. C++17, CMake 3.20+, find_package(anypay).</desc>
+
+  <defs>
+    <linearGradient id="apc-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#069354"/>
+      <stop offset="0.22" stop-color="#0077C0"/>
+      <stop offset="0.44" stop-color="#F5C867"/>
+      <stop offset="0.66" stop-color="#E9574F"/>
+      <stop offset="1" stop-color="#8D5CA7"/>
+    </linearGradient>
+    <radialGradient id="apc-orb" cx="80%" cy="45%" r="45%">
+      <stop offset="0" stop-color="#069354" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#0077C0" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#161616" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="apc-orb2" cx="10%" cy="50%" r="30%">
+      <stop offset="0" stop-color="#0077C0" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#161616" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="apc-flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0077C0" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#F5C867" stop-opacity="1"/>
+      <stop offset="0.7" stop-color="#069354" stop-opacity="1"/>
+      <stop offset="1" stop-color="#8D5CA7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="apc-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0077C0" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <clipPath id="apc-frame">
+      <rect x="0" y="0" width="1280" height="360" rx="16" ry="16"/>
+    </clipPath>
+    <clipPath id="apc-clip0"><rect class="apc-tw0" x="792" y="130" width="260" height="26"/></clipPath>
+    <clipPath id="apc-clip1"><rect class="apc-tw1" x="792" y="158" width="6" height="26"/></clipPath>
+    <clipPath id="apc-clip2"><rect class="apc-tw2" x="792" y="186" width="424" height="26"/></clipPath>
+    <clipPath id="apc-clip3"><rect class="apc-tw3" x="792" y="214" width="206" height="26"/></clipPath>
+    <clipPath id="apc-clip4"><rect class="apc-tw4" x="792" y="242" width="379" height="26"/></clipPath>
+    <clipPath id="apc-clip5"><rect class="apc-tw5" x="792" y="270" width="442" height="26"/></clipPath>
+    <style><![CDATA[
+      .apc-grid { animation: apc-pan 18s linear infinite; }
+      .apc-pulse { animation: apc-pulse 3.6s ease-in-out infinite; }
+      .apc-pulse-slow { animation: apc-pulse 5.5s ease-in-out infinite; }
+      .apc-dash { stroke-dasharray: 8 16; animation: apc-dash 2.8s linear infinite; }
+      .apc-dash-slow { stroke-dasharray: 4 18; animation: apc-dash 5.2s linear infinite; }
+      .apc-sheen { animation: apc-sheen 4.8s ease-in-out infinite; }
+      .apc-float { animation: apc-float 6s ease-in-out infinite; }
+      .apc-ring { animation: apc-ring 3.2s ease-out infinite; transform-origin: 110px 172px; }
+      .apc-badge { animation: apc-badge 2.8s ease-in-out infinite; }
+      .apc-cursor { animation: apc-blink 1.2s steps(1, end) infinite; }
+      .apc-code { animation: apc-codefade 12.0s ease-in-out infinite; }
+      .apc-tri1 { animation: apc-drift 9s ease-in-out infinite; }
+      .apc-tri2 { animation: apc-drift 11s ease-in-out -3s infinite; }
+      .apc-tri3 { animation: apc-drift 13s ease-in-out -6s infinite; }
+      .apc-tw0 { animation: apc-tw0 12.0s steps(28, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apc-tw0 { 0%, 0.0% { transform: scaleX(0); } 10.33%, 100% { transform: scaleX(1); } }
+      .apc-tw1 { animation: apc-tw1 12.0s steps(1, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apc-tw1 { 0%, 10.33% { transform: scaleX(0); } 20.67%, 100% { transform: scaleX(1); } }
+      .apc-tw2 { animation: apc-tw2 12.0s steps(46, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apc-tw2 { 0%, 20.67% { transform: scaleX(0); } 31.0%, 100% { transform: scaleX(1); } }
+      .apc-tw3 { animation: apc-tw3 12.0s steps(22, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apc-tw3 { 0%, 31.0% { transform: scaleX(0); } 41.33%, 100% { transform: scaleX(1); } }
+      .apc-tw4 { animation: apc-tw4 12.0s steps(41, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apc-tw4 { 0%, 41.33% { transform: scaleX(0); } 51.67%, 100% { transform: scaleX(1); } }
+      .apc-tw5 { animation: apc-tw5 12.0s steps(48, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apc-tw5 { 0%, 51.67% { transform: scaleX(0); } 62.0%, 100% { transform: scaleX(1); } }
+      @keyframes apc-pan { from { transform: translate(0,0); } to { transform: translate(-40px,-40px); } }
+      @keyframes apc-pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.9; } }
+      @keyframes apc-dash { to { stroke-dashoffset: -120; } }
+      @keyframes apc-sheen { 0% { transform: translateX(-60%); opacity: 0; } 20% { opacity: 0.55; } 50% { opacity: 0.15; } 100% { transform: translateX(180%); opacity: 0; } }
+      @keyframes apc-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      @keyframes apc-ring { 0% { opacity: 0.55; transform: scale(0.85); } 100% { opacity: 0; transform: scale(1.55); } }
+      @keyframes apc-badge { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 1; } }
+      @keyframes apc-blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes apc-codefade { 0%, 92% { opacity: 1; } 97% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes apc-drift { 0%, 100% { transform: translate(0,0) rotate(0deg); } 50% { transform: translate(6px,-10px) rotate(4deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        .apc-grid, .apc-pulse, .apc-pulse-slow, .apc-dash, .apc-dash-slow, .apc-sheen, .apc-float,
+        .apc-ring, .apc-badge, .apc-cursor, .apc-code, .apc-tri1, .apc-tri2, .apc-tri3,
+        .apc-tw0, .apc-tw1, .apc-tw2, .apc-tw3, .apc-tw4, .apc-tw5 {
+          animation: none !important; transform: none !important;
+        }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#apc-frame)">
+    <rect width="1280" height="360" fill="#161616"/>
+    <rect width="1280" height="360" fill="url(#apc-orb)"/>
+    <rect width="1280" height="360" fill="url(#apc-orb2)"/>
+    <g class="apc-grid">
+      <rect x="-40" y="-40" width="1360" height="440" fill="url(#apc-grid)"/>
+    </g>
+
+    <!-- Drifting triangle shards in the palette -->
+    <g opacity="0.22">
+      <path class="apc-tri1" d="M 640 40 L 676 58 L 650 84 Z" fill="#F5C867"/>
+      <path class="apc-tri2" d="M 700 300 L 742 318 L 712 336 Z" fill="#069354"/>
+      <path class="apc-tri3" d="M 560 300 L 584 286 L 590 318 Z" fill="#069354"/>
+    </g>
+
+    <rect x="1.5" y="1.5" width="1277" height="357" rx="14.5" ry="14.5" fill="none" stroke="#2E2E2E" stroke-width="2"/>
+    <rect x="8" y="8" width="1264" height="344" rx="10" ry="10" fill="none" stroke="#0077C0" stroke-opacity="0.28" stroke-width="1"/>
+    <g stroke-width="2" stroke-linecap="round" fill="none" opacity="0.95">
+      <path d="M24 48 V28 H44" stroke="#069354"/>
+      <path d="M1256 48 V28 H1236" stroke="#0077C0"/>
+      <path d="M24 312 V332 H44" stroke="#E9574F"/>
+      <path d="M1256 312 V332 H1236" stroke="#F5C867"/>
+    </g>
+
+    <g fill="none" stroke="url(#apc-flow)" stroke-width="1.5" opacity="0.7">
+      <path class="apc-dash" d="M184 314 C 360 318, 520 300, 740 300"/>
+      <path class="apc-dash-slow" d="M184 326 C 380 334, 540 318, 740 318"/>
+    </g>
+
+    <!-- Official five-triangle mark -->
+    <circle class="apc-ring" cx="110" cy="172" r="64" fill="none" stroke="#069354" stroke-width="1.5"/>
+    <circle class="apc-pulse-slow" cx="110" cy="172" r="58" fill="#069354" fill-opacity="0.06" stroke="#069354" stroke-opacity="0.30" stroke-width="1"/>
+    <g class="apc-float">
+      <g transform="translate(110 172) scale(0.60) translate(-86.25 -100.5)">
+      <path fill="#069354" d="M 50.5 11.0 L 67.0 21.0 L 43.0 45.0 Z"/>
+      <path fill="#0077C0" d="M 97.0 23.0 L 34.0 86.0 L 79.5 114.0 Z"/>
+      <path fill="#CEA012" d="M 124.0 47.0 L 114.0 135.0 L 99.0 150.0 Z"/>
+      <path fill="#F5C867" d="M 124.0 47.0 L 162.0 86.0 L 114.0 135.0 Z"/>
+      <path fill="#C74A43" d="M 10.5 113.0 L 97.0 151.5 L 82.0 166.5 Z"/>
+      <path fill="#E9574F" d="M 10.5 113.0 L 82.0 166.5 L 58.5 190.0 Z"/>
+      <path fill="#8D5CA7" d="M 153.0 127.0 L 114.0 166.0 L 141.5 183.0 Z"/>
+      </g>
+    </g>
+
+    <text x="184" y="150" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" fill="#069354">OFFICIAL SDK · C++17 · CMAKE</text>
+    <text x="184" y="198" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Anypay for C++</text>
+    <text x="184" y="234" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#C8C8C8">C++ client for the Anypay API and CloudEvents.</text>
+    <text x="184" y="258" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#C8C8C8">C++17, CMake 3.20+, find_package(anypay).</text>
+    <text x="184" y="290" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.2" fill="#F5C867">BITCOIN &amp; STABLECOIN PAYMENTS FOR BUSINESS</text>
+
+    <!-- Category badge -->
+    <g transform="translate(1000 36)">
+      <rect x="0" y="0" width="240" height="36" rx="18" fill="#2E2E2E" stroke="#069354" stroke-width="1.5" class="apc-badge"/>
+      <circle class="apc-pulse" cx="22" cy="18" r="5" fill="#069354"/>
+      <text x="36" y="23" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#FFFFFF">SDK · C++17</text>
+    </g>
+
+    <!-- Code window: the placeholder client, typed out -->
+    <g transform="translate(0 0)">
+      <rect x="752" y="92" width="488" height="226" rx="12" fill="#101010" stroke="#2E2E2E" stroke-width="1.5"/>
+      <rect x="752" y="92" width="488" height="30" rx="12" fill="#1C1C1C"/>
+      <rect x="752" y="110" width="488" height="12" fill="#1C1C1C"/>
+      <circle cx="772" cy="107" r="5" fill="#E9574F"/>
+      <circle cx="790" cy="107" r="5" fill="#F5C867"/>
+      <circle cx="808" cy="107" r="5" fill="#069354"/>
+      <text x="1224" y="111" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7A7A7A" text-anchor="end">main.cpp</text>
+      <text x="772" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">1</text>
+      <text x="772" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">2</text>
+      <text x="772" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">3</text>
+      <text x="772" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">4</text>
+      <text x="772" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">5</text>
+      <text x="772" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">6</text>
+      <g class="apc-code">
+      <text x="792" y="148" clip-path="url(#apc-clip0)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#8D5CA7">#include </tspan><tspan fill="#F5C867">&lt;anypay/anypay.hpp&gt;</tspan></text>
+      <text x="792" y="176" clip-path="url(#apc-clip1)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"></text>
+      <text x="792" y="204" clip-path="url(#apc-clip2)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#0077C0">anypay::Client </tspan><tspan fill="#E6E6E6">client{</tspan><tspan fill="#0077C0">anypay::Options</tspan><tspan fill="#E6E6E6">{token}};</tspan></text>
+      <text x="792" y="232" clip-path="url(#apc-clip3)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#0077C0">anypay</tspan><tspan fill="#E6E6E6">::</tspan><tspan fill="#069354">is_event_type</tspan><tspan fill="#E6E6E6">(</tspan></text>
+      <text x="792" y="260" clip-path="url(#apc-clip4)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#F5C867">  "com.anypayx.invoice.paid.v1"</tspan><tspan fill="#E6E6E6">); </tspan><tspan fill="#7A7A7A">// true</tspan></text>
+      <text x="792" y="288" clip-path="url(#apc-clip5)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#7A7A7A">// invoices &amp; events: generated from anypay-spec</tspan></text>
+      </g>
+      <rect class="apc-cursor" x="1232" y="273" width="9" height="19" fill="#069354" opacity="0.9"/>
+    </g>
+
+    <rect x="0" y="348" width="1280" height="12" fill="url(#apc-bar)"/>
+    <rect class="apc-sheen" x="0" y="348" width="280" height="12" fill="#FFFFFF" fill-opacity="0.28"/>
+  </g>
+</svg>
